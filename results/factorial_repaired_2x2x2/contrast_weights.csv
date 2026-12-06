@@ -1,0 +1,21 @@
+contrast,kind,F01,F02,F03,F04,F05,F06,F07,F08
+Ranking,main,-0.25,-0.25,-0.25,-0.25,0.25,0.25,0.25,0.25
+Quadrant,main,-0.25,-0.25,0.25,0.25,-0.25,-0.25,0.25,0.25
+Order,main,-0.25,0.25,-0.25,0.25,-0.25,0.25,-0.25,0.25
+Ranking × Quadrant,two_way,0.5,0.5,-0.5,-0.5,-0.5,-0.5,0.5,0.5
+Ranking × Order,two_way,0.5,-0.5,0.5,-0.5,-0.5,0.5,-0.5,0.5
+Quadrant × Order,two_way,0.5,-0.5,-0.5,0.5,0.5,-0.5,-0.5,0.5
+Ranking × Quadrant × Order,three_way,-1.0,1.0,1.0,-1.0,1.0,-1.0,-1.0,1.0
+Ranking | Q1+Q2 / Rank First,conditional,-1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+Ranking | Q1+Q2 / Filter First,conditional,0.0,-1.0,0.0,0.0,0.0,1.0,0.0,0.0
+Ranking | Q1 only / Rank First,conditional,0.0,0.0,-1.0,0.0,0.0,0.0,1.0,0.0
+Ranking | Q1 only / Filter First,conditional,0.0,0.0,0.0,-1.0,0.0,0.0,0.0,1.0
+Quadrant | Diffusion / Rank First,conditional,-1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+Quadrant | Diffusion / Filter First,conditional,0.0,-1.0,0.0,1.0,0.0,0.0,0.0,0.0
+Quadrant | RRG Distance / Rank First,conditional,0.0,0.0,0.0,0.0,-1.0,0.0,1.0,0.0
+Quadrant | RRG Distance / Filter First,conditional,0.0,0.0,0.0,0.0,0.0,-1.0,0.0,1.0
+Order | Diffusion / Q1+Q2,conditional,-1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+Order | Diffusion / Q1 only,conditional,0.0,0.0,-1.0,1.0,0.0,0.0,0.0,0.0
+Order | RRG Distance / Q1+Q2,conditional,0.0,0.0,0.0,0.0,-1.0,1.0,0.0,0.0
+Order | RRG Distance / Q1 only,conditional,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,1.0
+Pure_RRG_Q1 − Report_base,baseline_gap,-1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0

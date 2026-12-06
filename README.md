@@ -8,6 +8,8 @@
 
 ![Net asset value comparison](results/02_figures/01_net_nav.png)
 
+[April–October 2026 out-of-sample factorial experiment](results/factorial_oos_2026_04_10/) · [In-sample factorial results](results/factorial_repaired_2x2x2/)
+
 ## Strategies compared
 
 This repository reconstructs the sector and ETF rotation framework from Western Securities' *Sector and ETF Rotation under the Relative Rotation Graph (RRG) Framework*. It evaluates four strategies under a common data set, trading-cost model, and execution convention:

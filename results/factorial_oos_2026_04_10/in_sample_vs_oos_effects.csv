@@ -1,0 +1,4 @@
+Dimension,Contrast,In_Sample_CAGR_Difference_pp,OOS_Cumulative_Difference_pp,OOS_CAGR_Difference_pp,OOS_Mean_Monthly_Difference_pp,OOS_Positive_Pairs,Total_Pairs
+Quadrant,Q1 only minus Q1 + Q2,5.635711056775819,-1.3879423549852299,-3.000446869262125,-0.10221589967123251,3,4
+Ranking,Diffusion minus RRG Distance,3.3873866222819897,-1.2687833118083276,-2.603979965095808,-0.3976634377057725,1,4
+Order,Filter First minus Rank First,3.10211561932387,-11.955202179317364,-24.408311430938028,-1.841478999702165,0,4

@@ -1,0 +1,107 @@
+{
+  "valuation_anchor": "2026-03-31",
+  "last_session": "2026-10-30",
+  "sessions": 142,
+  "months": 7,
+  "new_formation_dates": [
+    "2026-04-30",
+    "2026-05-29",
+    "2026-06-30",
+    "2026-07-31",
+    "2026-08-31",
+    "2026-09-30"
+  ],
+  "first_execution": "2026-04-01; archived 2026-03-31 target",
+  "ongoing_portfolios": "continuous historical replay and valuation rebased at 2026-03-31",
+  "fees_per_side": 0.0003,
+  "source_database_sha256": "e71a0043112ba173307eac16acbecc1f72c232bb1780ddac455d32c02a407524",
+  "october_end_signal": "not executed; next session is November and excluded",
+  "use_all_earlier_announcements_before_dedup": true,
+  "quality": {
+    "F01": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "F02": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "F03": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "F04": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "F05": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "F06": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "F07": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "F08": {
+      "archived_nav_max_abs_difference": 8.881784197001252e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "Sector Momentum": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    },
+    "Equal-Weight ETFs": {
+      "archived_nav_max_abs_difference": 4.440892098500626e-16,
+      "stale_held_positions": [],
+      "missing_open_for_positive_target": 0,
+      "accounting_validated": true,
+      "fees_validated": true,
+      "next_open_execution_verified": true
+    }
+  },
+  "independent_execution_price_audit": {
+    "portfolio_rebalances": 70,
+    "missing_open_prices_for_preexisting_or_target_positions": 0,
+    "execution_prices_matched_raw_open_times_same_day_adjustment": true
+  }
+}
